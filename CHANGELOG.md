@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 – 2026-11-18
 
 - **Macro hotkeys that work while typing**: a global key listener (capture phase) runs macros for configured
   key combinations in text fields, chat, journal editors, the macro editor and everywhere else.
