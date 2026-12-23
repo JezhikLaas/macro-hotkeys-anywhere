@@ -72,6 +72,15 @@ if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement) {
 - `userHotkeys`, `worldHotkeys` – the stored lists,
 - `run(macroUuid)` – run a macro the way a hotkey does.
 
+## Foundry VTT Hosting
+
+This module is made by the people behind Domla Foundry Hosting:
+[managed Foundry VTT hosting from Germany](https://foundry.domla.de/en) for pen & paper groups.
+No port forwarding, servers in Germany, support in English and German, and 14 days free to try.
+All you need is your own Foundry VTT license. The module does not depend on our hosting.
+
+Auf Deutsch: [Foundry VTT Hosting aus Deutschland](https://foundry.domla.de/)
+
 ## License
 
 MIT
