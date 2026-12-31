@@ -1,0 +1,25 @@
+{
+  "id": "macro-hotkeys-anywhere",
+  "summary": {
+    "de": "Startet Makros per Tastenkombination, auch während du im Chat, in Charakterbögen oder im Journal tippst.",
+    "en": "Runs macros by key combination, even while you are typing in the chat, in character sheets or in the journal."
+  },
+  "requirements": {
+    "de": "Foundry 14",
+    "en": "Foundry 14"
+  },
+  "announcements": [
+    {
+      "id": "macro-hotkeys-anywhere-0.1.1",
+      "date": "2026-11-18",
+      "title": {
+        "de": "Neu: Macro Hotkeys Anywhere",
+        "en": "New: Macro Hotkeys Anywhere"
+      },
+      "text": {
+        "de": "Tastenkombinationen für Makros, die auch in Textfeldern funktionieren: eigene für jeden und gemeinsame für alle.",
+        "en": "Key combinations for macros that also work in text fields: personal ones for each user and shared ones for everyone."
+      }
+    }
+  ]
+}
