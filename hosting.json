@@ -20,6 +20,18 @@
         "de": "Tastenkombinationen für Makros, die auch in Textfeldern funktionieren: eigene für jeden und gemeinsame für alle.",
         "en": "Key combinations for macros that also work in text fields: personal ones for each user and shared ones for everyone."
       }
+    },
+    {
+      "id": "macro-hotkeys-anywhere-1.0.0",
+      "date": "2026-12-31",
+      "title": {
+        "de": "Macro Hotkeys Anywhere 1.0",
+        "en": "Macro Hotkeys Anywhere 1.0"
+      },
+      "text": {
+        "de": "Version 1.0 ist da: Makros per Tastenkombination, auch mitten im Tippen, mit eigenen Hotkeys für alle am Tisch.",
+        "en": "Version 1.0 is here: macros by key combination, even in the middle of typing, with personal hotkeys for everyone at the table."
+      }
     }
   ]
 }
